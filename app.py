@@ -96,7 +96,7 @@ if st.button("🚀 Run AI Clinical Triage", type="primary"):
 
     api_key = os.getenv("GROQ_API_KEY", "").strip()
     if not api_key or not api_key.startswith("gsk_"):
-        st.error("❌ .env फाइल में सही GROQ_API_KEY नहीं मिली! कृपया चेक करें कि आपकी चाबी 'gsk_' से शुरू होती है।")
+        st.error("❌Invalid or missing GROQ_API_KEY in .env or Streamlit Secrets! Please verify that your API key starts with 'gsk_'.")
         st.stop()
 
     cancer = str(patient_df["Cancer_Type"].iloc[0])
