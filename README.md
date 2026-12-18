@@ -14,20 +14,3 @@ An end-to-end Clinical Genomics Decision-Support & RAG Agent that ingests patien
 • Language & Data: Python, Pandas, Biopython (Bio.Entrez)
 • GenAI & Vector Search: LangChain, FAISS, Hugging Face (BAAI/bge-small-en-v1.5), Groq API (openai/gpt-oss-120b)
 • Frontend & Export: Streamlit, FPDF2
-
-⚙️ Local Setup & Run
-
-1. Clone the repository:bash
-git clone https://github.com/chiragprajapat14/ClinTrial-AI.git
-cd ClinTrial-AI
-Use code with caution.
-2. Install dependencies:bash
-pip install -r requirements.txt
-Use code with caution.
-3. Add API Keys in .env:text
-GROQ_API_KEY=your_groq_api_key
-NCBI_EMAIL=your_email@example.com
-Use code with caution.
-4. Run the Streamlit App:bash
-streamlit run app.py
-Use code with caution.
