@@ -1,0 +1,5 @@
+.env
+__pycache__/
+clinical_report.pdf
+*.xml
+.DS_Store

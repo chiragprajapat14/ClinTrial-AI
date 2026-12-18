@@ -1,0 +1,10 @@
+streamlit
+pandas
+biopython
+langchain
+langchain-community
+langchain-groq
+sentence-transformers
+faiss-cpu
+python-dotenv
+fpdf2
