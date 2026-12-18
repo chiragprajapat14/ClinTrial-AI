@@ -18,7 +18,7 @@ An end-to-end Clinical Genomics Decision-Support & RAG Agent that ingests patien
 ⚙️ Local Setup & Run
 
 1. Clone the repository:bash
-git clone https://github.com/YOUR_USERNAME/ClinTrial-AI.git
+git clone https://github.com/chiragprajapat14/ClinTrial-AI.git
 cd ClinTrial-AI
 Use code with caution.
 2. Install dependencies:bash
